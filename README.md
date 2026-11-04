@@ -1,6 +1,6 @@
 <h3 align="left">Rian Luis Mabait</h3>
 
-Full Stack Developer, focused on building scalable web and mobile applications using React, Next.js, TypeScript, Flutter. Experienced in owning product delivery from development to deployment. A thinker who builds with purpose, passion, and curiosity.
+Full Stack Developer, focused on building scalable web and mobile applications. Experienced in owning product delivery from development to deployment. A thinker who builds with purpose, passion, and curiosity.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rian-mabait-a1044626b) 
 
