@@ -11,6 +11,7 @@ Full Stack Developer, focused on building scalable applications. Experienced in 
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
   <img src="https://img.shields.io/badge/Next.js-%2320232a.svg?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/AWS-%2320232a.svg?style=for-the-badge&logo=amazonwebservices&logoColor=%23FF9900" />
 </p>
 
 
