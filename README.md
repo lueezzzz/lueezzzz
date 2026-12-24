@@ -7,12 +7,12 @@ Full Stack Developer, focused on building scalable web and mobile applications. 
 ---
 
 <p style="display:flex; align-items:center; gap:5px;">
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/typescript-%2320232a.svg?style=for-the-badge&logo=typescript&logoColor=%23007ACC" />
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
   <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-%2320232a.svg?style=for-the-badge&logo=angular&logoColor=%23DD0031" />
+  <img src="https://img.shields.io/badge/.NET-%2320232a.svg?style=for-the-badge&logo=dotnet&logoColor=%23512BD4">
 </p>
 
 <p style="display:flex; align-items:center; gap:5px;">
