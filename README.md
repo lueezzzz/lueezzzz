@@ -2,8 +2,6 @@
 
 Full Stack Developer, focused on building scalable applications. Experienced in owning product delivery from development to deployment. A thinker who builds with purpose, passion, and curiosity.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rian-mabait-a1044626b) 
-
 ---
 
 <p style="display:flex; align-items:center; gap:5px;">
